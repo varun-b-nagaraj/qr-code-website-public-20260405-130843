@@ -3,16 +3,15 @@ import { HeroSearch } from "@/components/HeroSearch";
 import aboutImage from "@/public/landing-page/about.jpeg";
 import conservationImage from "@/public/landing-page/conservation.jpeg";
 import historyImage from "@/public/landing-page/history.png";
-import identifyImage from "@/public/landing-page/identify-plants-and-wildlife.jpeg";
 import mapImage from "@/public/landing-page/trail-map.png";
 import nativeImage from "@/public/landing-page/native-species-library.jpeg";
 
 const cardItems = [
   {
-    title: "Identify Plants and Wildlife",
-    description: "Upload a photo to identify plants and wildlife around the park.",
-    image: identifyImage,
-    href: "/ai",
+    title: "Research PDFs",
+    description: "Open section-by-section species tables and downloadable field reference PDFs.",
+    image: nativeImage,
+    href: "/species",
   },
   {
     title: "Trail Map",

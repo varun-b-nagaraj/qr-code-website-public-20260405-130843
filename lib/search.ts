@@ -11,9 +11,9 @@ export interface SearchResult {
 
 const staticPages: SearchResult[] = [
   {
-    title: "Identify Species",
-    description: "Upload a photo and get a mocked species result.",
-    href: "/ai",
+    title: "Research Library",
+    description: "Browse research tables and downloadable section PDFs.",
+    href: "/species",
     type: "Page",
   },
   {

@@ -29,7 +29,7 @@ export default function AboutPage() {
             <li>Information about nearby plants and wildlife</li>
             <li>Historical context about the park or trail</li>
             <li>Conservation tips relevant to that location</li>
-            <li>Optional photo-based species identification</li>
+            <li>Sectioned research tables and downloadable species PDFs</li>
           </ul>
           <p className="mt-2 text-county-text">
             The system is designed to be simple and accessible, requiring only a smartphone camera to use.
@@ -81,7 +81,7 @@ export default function AboutPage() {
           <p className="mt-2 text-county-text">Future integrations may include:</p>
           <ul className="mt-2 ml-5 list-disc space-y-2 text-county-text">
             <li>Expanded species databases</li>
-            <li>AI-assisted plant and wildlife identification</li>
+            <li>Additional curated research sections by habitat and season</li>
             <li>County-managed content systems and hosting</li>
           </ul>
           <p className="mt-2 text-county-text">

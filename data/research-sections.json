@@ -1,0 +1,128 @@
+[
+  {
+    "id": "plants",
+    "title": "Plants",
+    "sourceFile": "research/plants.md",
+    "pdfPath": "/research-pdfs/plants-reference.pdf",
+    "speciesSlugs": [
+      "escarpment-live-oak",
+      "cedar-elm",
+      "post-oak",
+      "ashe-juniper",
+      "sugarberry",
+      "pecan",
+      "texas-red-oak",
+      "texas-redbud",
+      "american-sycamore",
+      "bald-cypress"
+    ]
+  },
+  {
+    "id": "birds",
+    "title": "Birds",
+    "sourceFile": "research/birds.md",
+    "pdfPath": "/research-pdfs/birds-reference.pdf",
+    "speciesSlugs": [
+      "northern-cardinal",
+      "blue-jay",
+      "american-crow",
+      "great-tailed-grackle",
+      "northern-mockingbird",
+      "carolina-chickadee",
+      "black-crested-titmouse",
+      "carolina-wren",
+      "bewicks-wren",
+      "northern-house-wren"
+    ]
+  },
+  {
+    "id": "mammals",
+    "title": "Mammals",
+    "sourceFile": "research/animals.md",
+    "pdfPath": "/research-pdfs/mammals-reference.pdf",
+    "speciesSlugs": [
+      "white-tailed-deer",
+      "coyote",
+      "bobcat",
+      "common-gray-fox",
+      "northern-raccoon",
+      "virginia-opossum",
+      "nine-banded-armadillo",
+      "striped-skunk",
+      "ringtail",
+      "american-badger"
+    ]
+  },
+  {
+    "id": "amphibians",
+    "title": "Amphibians",
+    "sourceFile": "research/amphibian.md",
+    "pdfPath": "/research-pdfs/amphibians-reference.pdf",
+    "speciesSlugs": [
+      "american-bullfrog",
+      "rio-grande-leopard-frog",
+      "plains-leopard-frog",
+      "blanchards-cricket-frog",
+      "canyon-treefrog",
+      "streckers-chorus-frog",
+      "gulf-coast-toad",
+      "great-plains-toad",
+      "woodhouses-toad",
+      "texas-toad"
+    ]
+  },
+  {
+    "id": "fish",
+    "title": "Fish",
+    "sourceFile": "research/fish/fish.md",
+    "pdfPath": "/research-pdfs/fish-reference.pdf",
+    "speciesSlugs": [
+      "largemouth-bass",
+      "bluegill-sunfish",
+      "channel-catfish",
+      "common-carp",
+      "grass-carp",
+      "blue-catfish",
+      "flathead-catfish",
+      "black-crappie",
+      "spotted-gar",
+      "florida-longear-sunfish"
+    ]
+  },
+  {
+    "id": "reptiles",
+    "title": "Reptiles",
+    "sourceFile": "research/reptiles.md",
+    "pdfPath": "/research-pdfs/reptiles-reference.pdf",
+    "speciesSlugs": [
+      "common-snapping-turtle",
+      "yellow-mud-turtle",
+      "texas-cooter",
+      "red-eared-slider",
+      "spiny-softshell",
+      "texas-map-turtle",
+      "ornate-box-turtle",
+      "texas-tortoise",
+      "mediterranean-house-gecko",
+      "green-anole"
+    ]
+  },
+  {
+    "id": "insects",
+    "title": "Insects",
+    "sourceFile": "research/insects.md",
+    "pdfPath": "/research-pdfs/insects-reference.pdf",
+    "speciesSlugs": [
+      "monarch-butterfly",
+      "gulf-fritillary",
+      "pipevine-swallowtail",
+      "giant-swallowtail",
+      "black-swallowtail",
+      "white-lined-sphinx",
+      "western-honey-bee",
+      "common-eastern-bumble-bee",
+      "eastern-carpenter-bee",
+      "texas-striped-sweat-bee"
+    ]
+  }
+]

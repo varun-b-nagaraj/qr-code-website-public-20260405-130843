@@ -60,18 +60,6 @@ export function Header() {
 
         <div className="ml-auto hidden items-center gap-2 lg:flex">
           <Link
-            href="/ai"
-            className={`inline-flex items-center gap-2 rounded-full border px-3 py-2 text-sm font-semibold transition-colors ${
-              pathname.startsWith("/ai")
-                ? "border-county-green bg-county-panel text-county-green"
-                : "border-county-green text-county-blue hover:bg-county-panel"
-            }`}
-            aria-label="AI Assistant"
-          >
-            <span aria-hidden>✦</span>
-            <span>AI Assistant</span>
-          </Link>
-          <Link
             href="/"
             className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-county-green text-county-blue transition-colors hover:bg-county-panel"
             aria-label="Home"
@@ -82,11 +70,11 @@ export function Header() {
 
         <div className="ml-auto flex items-center gap-2 lg:hidden">
           <Link
-            href="/ai"
+            href="/"
             className="inline-flex h-10 min-w-[112px] items-center justify-center rounded-full border-2 border-county-green bg-white px-4 text-sm font-semibold text-county-green"
-            aria-label="Open AI Scan"
+            aria-label="Open Home"
           >
-            AI Scan
+            Home
           </Link>
           <button
             type="button"

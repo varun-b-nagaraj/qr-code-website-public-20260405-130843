@@ -7,11 +7,13 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "generate:research-pdfs": "node scripts/generate-research-pdfs.mjs",
     "sync:inat-images": "node scripts/sync-inat-species-media.mjs",
     "download:species-pictures": "node scripts/download-species-pictures.mjs"
   },
   "dependencies": {
     "next": "16.1.6",
+    "pdfkit": "^0.18.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "xlsx": "^0.18.5"

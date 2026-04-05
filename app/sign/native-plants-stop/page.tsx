@@ -33,11 +33,11 @@ export default function NativePlantsStopPage() {
         </section>
 
         <div className="mt-8 flex flex-wrap gap-3">
-          <Link href="/ai" className="rounded-full bg-county-green px-5 py-2 font-semibold text-white">
-            Identify From Photo
+          <Link href="/species" className="rounded-full bg-county-green px-5 py-2 font-semibold text-white">
+            Open Research Library
           </Link>
-          <Link href="/species" className="rounded-full bg-county-blue px-5 py-2 font-semibold text-white">
-            Browse Species
+          <Link href="/trails/champion-park-trail" className="rounded-full bg-county-blue px-5 py-2 font-semibold text-white">
+            Back To Trail Page
           </Link>
         </div>
       </section>
